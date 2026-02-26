@@ -1,0 +1,12 @@
+pandas
+numpy
+scikit-learn
+xgboost
+imbalanced-learn
+shap
+fastapi
+uvicorn[standard]
+joblib
+pydantic
+kaggle
+kagglehub[pandas-datasets]
